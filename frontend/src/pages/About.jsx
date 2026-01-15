@@ -24,9 +24,9 @@ const About = () => {
       <div className="container mx-auto px-4 lg:px-8">
         <div className="max-w-5xl mx-auto">
           {/* Hero */}
-          <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
-            <div className="space-y-6">
-              <h1 className="text-4xl lg:text-6xl font-bold">
+          <div className="grid lg:grid-cols-2 gap-10 items-center mb-20">
+            <div className="space-y-5">
+              <h1 className="text-4xl lg:text-5xl font-bold">
                 Hi, I'm <span className="text-blue-500">Harshit</span>
               </h1>
               <p className="text-xl text-gray-400">
@@ -49,9 +49,9 @@ const About = () => {
             <div className="relative">
               <div className="aspect-square rounded-2xl bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-xl border border-white/10 overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=600&fit=crop"
+                  src="https://customer-assets.emergentagent.com/job_designharshit/artifacts/676qy9mu_Harshit%201.jpeg"
                   alt="Harshit - UI/UX Designer"
-                  className="w-full h-full object-cover opacity-80"
+                  className="w-full h-full object-cover"
                 />
               </div>
             </div>
