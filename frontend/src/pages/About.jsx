@@ -47,11 +47,11 @@ const About = () => {
               </Button>
             </div>
             <div className="relative">
-              <div className="aspect-square rounded-2xl bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-xl border border-white/10 overflow-hidden">
+              <div className="rounded-2xl bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-xl border border-white/10 overflow-hidden p-4">
                 <img
                   src="https://customer-assets.emergentagent.com/job_designharshit/artifacts/676qy9mu_Harshit%201.jpeg"
                   alt="Harshit - UI/UX Designer"
-                  className="w-full h-full object-cover"
+                  className="w-full h-auto object-contain rounded-lg"
                 />
               </div>
             </div>
