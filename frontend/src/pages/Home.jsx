@@ -35,19 +35,19 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-black text-white">
       {/* Hero Section */}
-      <section className="pt-32 pb-20 lg:pt-40 lg:pb-32">
+      <section className="pt-28 pb-16 lg:pt-32 lg:pb-20">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            <div className="space-y-5">
               <Badge className="bg-blue-500/10 text-blue-400 border-blue-500/20 hover:bg-blue-500/20">
                 Available for projects • NDA-friendly
               </Badge>
-              <h1 className="text-4xl lg:text-6xl font-bold leading-tight">
+              <h1 className="text-4xl lg:text-5xl font-bold leading-tight">
                 Modern App & Website
                 <span className="text-blue-500"> UI Design </span>
                 in Figma
               </h1>
-              <p className="text-gray-400 text-lg leading-relaxed">
+              <p className="text-gray-400 text-base leading-relaxed">
                 I design clean, premium and user-friendly UI/UX for startups and businesses. 
                 Fast delivery, modern layout, and developer-friendly handoff.
               </p>
@@ -76,9 +76,9 @@ const Home = () => {
             <div className="relative">
               <div className="aspect-square rounded-2xl bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-xl border border-white/10 overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=600&fit=crop"
+                  src="https://customer-assets.emergentagent.com/job_designharshit/artifacts/676qy9mu_Harshit%201.jpeg"
                   alt="Harshit - UI/UX Designer"
-                  className="w-full h-full object-cover opacity-80"
+                  className="w-full h-full object-cover"
                 />
               </div>
             </div>
