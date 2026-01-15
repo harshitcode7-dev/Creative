@@ -74,11 +74,11 @@ const Home = () => {
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-square rounded-2xl bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-xl border border-white/10 overflow-hidden">
+              <div className="rounded-2xl overflow-hidden">
                 <img
-                  src="https://customer-assets.emergentagent.com/job_designharshit/artifacts/676qy9mu_Harshit%201.jpeg"
-                  alt="Harshit - UI/UX Designer"
-                  className="w-full h-full object-cover"
+                  src="https://customer-assets.emergentagent.com/job_designharshit/artifacts/djszkmq7_HEro.png"
+                  alt="UI/UX Design - SaaS Solutions"
+                  className="w-full h-auto object-contain"
                 />
               </div>
             </div>
