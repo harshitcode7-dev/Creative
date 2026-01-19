@@ -98,14 +98,14 @@ const Footer = () => {
             <h3 className="text-white font-semibold mb-4">Connect</h3>
             <div className="flex gap-3">
               <a
-                href="#"
+                href="https://www.linkedin.com/in/harshit-creativedesigns-4745783a6/"
                 className="w-10 h-10 bg-white/5 hover:bg-blue-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all"
                 aria-label="LinkedIn"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/harshitcreativedesigns/"
                 className="w-10 h-10 bg-white/5 hover:bg-blue-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all"
                 aria-label="Instagram"
               >
