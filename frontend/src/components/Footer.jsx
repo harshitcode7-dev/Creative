@@ -8,6 +8,20 @@ const Footer = () => {
   const handleWhatsApp = () => {
     window.open('https://wa.me/919621379109', '_blank');
   };
+    const handleEmail = () => {
+    const to = "harshitcreativedesigns@gmail.com";
+    const subject = "Project Inquiry";
+    const body = "Hello Harshit,";
+
+    const gmailUrl =
+      `https://mail.google.com/mail/?view=cm&fs=1` +
+      `&to=${encodeURIComponent(to)}` +
+      `&su=${encodeURIComponent(subject)}` +
+      `&body=${encodeURIComponent(body)}`;
+
+    window.open(gmailUrl, "_blank", "noopener,noreferrer");
+  };
+
 
   return (
     <footer className="bg-black border-t border-white/10 mt-auto">
@@ -70,15 +84,18 @@ const Footer = () => {
                   +91 9621379109
                 </a>
               </li>
-              <li>
-                <a
-                  href="mailto:harshitcreativedesigns@gmail.com"
-                  className="flex items-center gap-2 text-gray-400 hover:text-white text-sm transition-colors"
-                >
-                  <Mail className="w-4 h-4" />
-                  harshitcreativedesigns@gmail.com
-                </a>
-              </li>
+            <li>
+  <button
+    type="button"
+    onClick={handleEmail}
+    className="flex items-center gap-2 text-gray-400 hover:text-white text-sm transition-colors"
+  >
+    <Mail className="w-4 h-4" />
+    harshitcreativedesigns@gmail.com
+  </button>
+</li>
+
+
               <li>
                 <div className="flex items-center gap-2 text-gray-400 text-sm">
                   <MapPin className="w-4 h-4" />
