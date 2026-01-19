@@ -72,11 +72,9 @@ const Footer = () => {
                   +91 9621379109
                 </a>
               </li>
-           <li>
+          <li>
   <a
-    href="https://mail.google.com/mail/?view=cm&fs=1&to=harshitcreativedesigns@gmail.com&su=Project%20Inquiry&body=Hello%20Harshit"
-    target="_blank"
-    rel="noopener noreferrer"
+    href="mailto:harshitcreativedesigns@gmail.com"
     className="flex items-center gap-2 text-gray-400 hover:text-white text-sm transition-colors"
   >
     <Mail className="w-4 h-4" />
